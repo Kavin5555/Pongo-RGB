@@ -6,7 +6,7 @@ Pongo RGB adalah aplikasi komunitas untuk mengatur lampu keyboard RGB satu zona 
 
 **Versi 2.1** · **Windows 64-bit** · **RGB satu zona**
 
-Pernah digunakan pada Axioo Pongo 750. Dukungan model lain bergantung pada keyboard, firmware, dan driver. Ini bukan produk resmi Axioo.
+dukungan pada Axioo Pongo 750,725,735,760 (model lain yang rgb 1 zone dari axioo). Dukungan model lain bergantung pada keyboard, firmware, dan driver. Ini bukan produk resmi Axioo.
 
 ## ✨ Pilih efekmu
 
